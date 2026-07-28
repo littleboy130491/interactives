@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+/* Archive */
+.archive {
+  min-height: 100vh;
+  padding: var(--space-12) var(--space-8);
+  max-width: var(--container-sm);
+  margin-inline: auto;
+}
+
+.archive__header {
+  margin-bottom: var(--space-12);
+}
+
+.archive__title {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-3);
+}
+
+.archive__lede {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+}
+
+.archive__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.archive__link {
+  display: block;
+  padding: var(--space-4) 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--font-medium);
+  color: var(--color-text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-border);
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.archive__link:hover {
+  color: var(--color-accent);
+}
+
+.archive__empty {
+  color: var(--color-text-muted);
+}
+
+.archive__empty code {
+  font-size: var(--text-sm);
+  color: var(--color-text-subtle);
+}
